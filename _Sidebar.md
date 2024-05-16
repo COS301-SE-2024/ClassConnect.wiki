@@ -1,0 +1,1 @@
+![primary logo](https://github.com/COS301-SE-2024/ClassConnect/assets/162315978/b34c46a4-5553-4044-96eb-d077bea5f7b9)
