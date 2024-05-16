@@ -1,5 +1,1 @@
-<div align="center">
-
-© Phantom Works
-
-</div>
+<div align="center">© Phantom Works</div>
