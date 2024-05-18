@@ -38,6 +38,6 @@ The Observer pattern is an ideal choice for our system due to its ability to han
 
 ## Constraints
 
-No constraints mentioned
+No constraints mentioned.
 
 # Technology Requirements
