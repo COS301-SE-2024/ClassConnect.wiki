@@ -27,6 +27,7 @@ Real-time viewing and interaction capabilities for students, along with access t
 # Service Contracts
 
 # Class diagram
+![class diagram (dark)](https://github.com/COS301-SE-2024/ClassConnect/assets/162315978/d6bbcd65-591f-42fb-8028-9a5b34369d7b)
 
 # Architectural requirements
 
