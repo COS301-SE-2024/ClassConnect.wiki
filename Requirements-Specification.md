@@ -1,5 +1,25 @@
 # Introduction
 
+## Vision
+
+Our vision is to provide lecturers and academic staff with the tools necessary to create an interactive, collaborative learning environment that inspires curiosity and exploration. Through dynamic 3D visuals and interactive materials, **ClassConnect** aims to cultivate an atmosphere where learning is not just informative but also deeply engaging and enjoyable for all participants.
+ 
+## Objectives
+
+The primary objective of the project is to develop a comprehensive web application that provides a platform that innovative lecturers can easily incorporate into their lessons, enhancing the learning experience for students across various disciplines.
+
+## Business Need
+
+The business need for the application arises from recent advancements in virtual reality (VR), 3D rendering, and streaming technologies, along with the emergence of new VR platforms like Apple Vision and Meta Quest. As a result, there is a growing number of individuals with access to VR headsets. However, there is currently a limited number of applications that fulfill the need for educational content in this space. Therefore, the web application addresses a significant gap in the market by providing a solution that leverages these technological advancements to deliver immersive and interactive educational experiences. 
+
+## Project Scope
+
+The project scope involves developing **ClassConnect**, an immersive educational platform, focusing on the following key aspects:
+User enrollment and workspace management functionalities for administrators.
+Construction and scheduling of lessons with 3D environment integration for lecturers.
+Inclusion of features for 3D environment manipulation and annotation.
+Real-time viewing and interaction capabilities for students, along with access to learning materials.
+
 # User Stories
 
 # Functional Requirements
