@@ -61,3 +61,24 @@ The Observer pattern is an ideal choice for our system due to its ability to han
 No constraints mentioned.
 
 # Technology Requirements
+
+This explains the different technologies used to build **ClassConnect**:
+
+## For the user interface:
+* **SvelteKit**: This is a modern and efficient framework that helps create **ClassConnect's** responsive and interactive design.
+* **Threlte**: This library combines 3D features (from Three.js) with SvelteKit, allowing for the creation of 3D elements within the educational platform.
+
+## Behind the scenes:
+* **NestJS**: This is a framework for building the backend of **ClassConnect** using Node.js. It keeps the application well-organized and easy to maintain.
+
+## Making sure it works right:
+* **Svelte Testing Library**: This is a tool for testing the individual parts (components) of the user interface.
+* **NestJS Testing**: This uses built-in NestJS tools to test how the application interacts with data (APIs).
+* **Cypress**: This is a more advanced tool for testing the entire user experience from start to finish.
+
+## Storing information:
+* **Blob Storage**: This efficiently stores user data and any 3D elements used in **ClassConnect**.
+* **MongoDB Atlas**: This is the database that holds all of **ClassConnect's** information, chosen for its flexibility and ability to handle growth.
+
+## Making it available to everyone:
+* **App Service**: This is what deploys the web application, ensuring it runs smoothly and can handle more users if needed.
