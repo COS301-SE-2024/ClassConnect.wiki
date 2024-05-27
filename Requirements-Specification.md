@@ -21,8 +21,65 @@ Inclusion of features for 3D environment manipulation and annotation.
 Real-time viewing and interaction capabilities for students, along with access to learning materials.
 
 # User Stories
+## Admin
+- As an Administrator, I should be able to manage and add different organisations to the platform with ease.
+- As an Administrator, I should be able to control which people I can add to the organisation and who I also remove from it. The people I should be able to add would be academic staff and students.
+- As an Administrator, I should be able to control the permissions that the people I add to the organisation have.
+- As an Administrator, I should be able to add and remove workspaces that will be used by the staff and the students.
+
+## Lecturer
+As a lecturer, I should be able to:
+- Create a workspace where I can upload study material and plan lessons for the students of the courses I coordinate.
+- Make edits to the information regarding the documents that I upload.
+- Freely manipulate the 3D objects during my lessons to help the students better visualize certain topics that may seem complex or complicated.
+- Communicate with my students so that any questions that arise during a lesson can be promptly answered. I would like the ability to remove anybody from my class who could be disrupting the lesson I am presenting.
+- Record lectures to refer to for future use.
+- Invite other lecturers and other academic staff to the classes I present so that they could present as well.
+
+## Student
+As a student, I should be able to:
+- Join the lessons that lecturers have set out for me and be able to download the relevant material from the lectures on any device I have available.
+- Communicate with the lecturer during the lessons to address any concerns or questions I have about the lecture.
+- Receive notifications of any new content related to the class that I am taking and view any announcements that the lecturer has prepared.
 
 # Functional Requirements
+
+## 1. Organisation Management
+
+1.1 Administrators should be able to create organisations.
+1.2 Administrators should be able to add lecturers to the organisation.
+1.3 Administrators should be able to create organisations.
+1.4 Administrators should be able to add students to the organisation.
+1.5 Administrators should be able to remove students from organisations.
+1.6 Administrators should be able to remove lecturers from organisations.
+1.7 Administrators should be able to enroll students into a workspace.
+1.8 Administrators should be able to rename organisations.
+1.9 Administrators should be able to remove organisations.
+1.10 Administrators should be able to edit the details of an organisation.
+
+## 2. Workspace Management
+
+2.1 Lecturers should be able to upload files into the workspace.
+2.2 Lecturers should be able to schedule lessons on the workspace.
+2.3 Lecturers should be able to edit the details of the documents they upload.
+2.4 Lecturers should be able to upload 3D models into the workspace for lessons.
+2.5 Lecturers should be able to access 3D models from the workspace.
+2.6 Lecturers should be able to access 3D models from the organisation.
+2.7 3D models should be able to be shared with the organisation.
+2.8 Lecturers should be able to remove files from the workspace.
+2.9 Students should be able to download learning material from the workspace.
+2.10 Students should be able to view learning material that has been uploaded to the workspace.
+2.11 Students should be able to mark documents that they would like to see appear more prominently on their page as their 'favourite'.
+
+## 3. 3D Environment Lessons
+
+3.1 Students should be able to join the lessons.
+3.2 Students should be able to view the 3D environment in real-time.
+3.3 Students should be notified about a lesson taking place.
+3.4 Students should have a sandbox to freely manipulate 3D objects in.
+3.5 Lecturers should be able to set the permission of who can communicate by voice.
+3.6 Lecturers should be able to set the permission of who can communicate by typing.
+
 
 # Service Contracts
 
