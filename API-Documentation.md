@@ -83,7 +83,7 @@
   }
   ```
 
-### Delete User
+### Delete User (Done)
 **Endpoint:** `DELETE /users/{id}`
 - **Description:** Delete a user.
 - **Response:**
