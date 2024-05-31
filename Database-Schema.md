@@ -1,5 +1,3 @@
-# Database Design
-
 ## Users Collection
 
 ### Schema:
