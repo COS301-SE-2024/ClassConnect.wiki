@@ -1,5 +1,3 @@
-# API Documentation
-
 ## User Management
 
 ### Create User (Done)
