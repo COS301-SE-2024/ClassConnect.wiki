@@ -28,19 +28,17 @@ Real-time viewing and interaction capabilities for students, along with access t
 - As an Administrator, I should be able to add and remove workspaces that will be used by the staff and the students.
 
 ## Lecturer
-As a lecturer, I should be able to:
-- Create a workspace where I can upload study material and plan lessons for the students of the courses I coordinate.
-- Make edits to the information regarding the documents that I upload.
-- Freely manipulate the 3D objects during my lessons to help the students better visualize certain topics that may seem complex or complicated.
-- Communicate with my students so that any questions that arise during a lesson can be promptly answered. I would like the ability to remove anybody from my class who could be disrupting the lesson I am presenting.
-- Record lectures to refer to for future use.
-- Invite other lecturers and other academic staff to the classes I present so that they could present as well.
+- As a lecturer, I should be able to create a workspace where I can upload study material and plan lessons for the students of the courses I coordinate.
+- As a lecturer, I should be able to make edits to the information regarding the documents that I upload.
+- As a lecturer, I should be able to freely manipulate the 3D objects during my lessons to help the students better visualize certain topics that may seem complex or complicated.
+- As a lecturer, I should be able to communicate with my students so that any questions that arise during a lesson can be promptly answered. I would like the ability to remove anybody from my class who could be disrupting the lesson I am presenting.
+- As a lecturer, I should be able to record lectures to refer to for future use.
+- As a lecturer, I should be able to invite other lecturers and other academic staff to the classes I present so that they could present as well.
 
 ## Student
-As a student, I should be able to:
-- Join the lessons that lecturers have set out for me and be able to download the relevant material from the lectures on any device I have available.
-- Communicate with the lecturer during the lessons to address any concerns or questions I have about the lecture.
-- Receive notifications of any new content related to the class that I am taking and view any announcements that the lecturer has prepared.
+- As a student, I should be able to join the lessons that lecturers have set out for me and be able to download the relevant material from the lectures on any device I have available.
+- As a student, I should be able to communicate with the lecturer during the lessons to address any concerns or questions I have about the lecture.
+- As a student, I should be able to receive notifications of any new content related to the class that I am taking and view any announcements that the lecturer has prepared.
 
 # Functional Requirements
 
