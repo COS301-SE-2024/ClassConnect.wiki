@@ -1,3 +1,65 @@
+## Authentication
+
+### Sign Up
+**Endpoint:** `POST /signup`
+- **Description:** Register a new user account.
+- **Request Body:**
+  ```json
+  {
+    "name": "John",
+    "surname": "Doe",
+    "email": "johndoe@example.com",
+    "password": "password123",
+    "role": "admin",
+    "image": "https://example.com/images/johndoe.jpg"
+  }
+  ```
+- **Response:**
+  ```json
+  {
+    "id": "60d21b4667d0d8992e610c85",
+    "name": "John",
+    "surname": "Doe",
+    "username": "a24125634"
+    "email": "johndoe@example.com",
+    "role": "admin",
+    "organizations": [],
+    "workspaces": [],
+    "image": "https://example.com/images/johndoe.jpg",
+    "createdAt": "2023-01-01T00:00:00.000Z",
+    "updatedAt": "2023-01-01T00:00:00.000Z",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9"
+  }
+  ```
+
+### Sign In
+**Endpoint:** `POST /signin`
+- **Description:** Authenticate an existing user and return a token.
+- **Request Body:**
+  ```json
+  {
+    "username": "a24125634",
+    "password": "password123"
+  }
+  ```
+- **Response:**
+  ```json
+  {
+    "id": "60d21b4667d0d8992e610c85",
+    "username": "a24125634",
+    "name": "John",
+    "surname": "Doe",
+    "email": "johndoe@example.com",
+    "role": "admin",
+    "organizations": ["60d21b4967d0d8992e610c86"],
+    "workspaces": ["60d21b4c67d0d8992e610c87"],
+    "image": "https://example.com/images/johndoe.jpg",
+    "createdAt": "2023-01-01T00:00:00.000Z",
+    "updatedAt": "2023-01-01T00:00:00.000Z",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9"
+  }
+  ```
+
 ## User Management
 
 ### Create User
@@ -14,16 +76,17 @@
     "image": "https://example.com/images/johndoe.jpg"
   }
   ```
+
 - **Response:**
   ```json
   {
     "id": "60d21b4667d0d8992e610c85",
-    "username": "john.doe",
+    "username": "a24125634",
     "name": "John",
     "surname": "Doe",
     "email": "johndoe@example.com",
     "role": "admin",
-    "organizations": [],
+    "organizations": ["60d21b4967d0d8992e610c86"],
     "workspaces": [],
     "image": "https://example.com/images/johndoe.jpg",
     "createdAt": "2023-01-01T00:00:00.000Z",
@@ -38,7 +101,7 @@
   ```json
   {
     "id": "60d21b4667d0d8992e610c85",
-    "username": "john.doe",
+    "username": "a24125634",
     "name": "John",
     "surname": "Doe",
     "email": "johndoe@example.com",
@@ -49,6 +112,47 @@
     "createdAt": "2023-01-01T00:00:00.000Z",
     "updatedAt": "2023-01-01T00:00:00.000Z"
   }
+  ```
+
+### Get Users
+**Endpoint:** `GET /users/`
+- **Description:** Retrieve a list users details depending on the filter
+- **Request Body:**
+  ```json
+  {
+    "organisation": "60d21b4967d0d8992e610c86",
+  }
+  ```
+- **Response:**
+  ```json
+  [
+    {
+      "id": "60d21b4667d0d8992e610c85",
+      "username": "a24125634",
+      "name": "John",
+      "surname": "Doe",
+      "email": "johndoe@example.com",
+      "role": "admin",
+      "organizations": ["60d21b4967d0d8992e610c86"],
+      "workspaces": ["60d21b4c67d0d8992e610c87"],
+      "image": "https://example.com/images/johndoe.jpg",
+      "createdAt": "2023-01-01T00:00:00.000Z",
+      "updatedAt": "2023-01-01T00:00:00.000Z"
+    },
+    {
+     "id": "60d21b4667d0d8992e610c85",
+     "username": "s24124534",
+     "name": "Sam",
+     "surname": "Dude",
+     "email": "johndoe@example.com",
+     "role": "admin",
+     "organizations": ["60d21b4967d0d8992e610c86"],
+     "workspaces": ["60d21b4c67d0d8992e610c87"],
+     "image": "https://example.com/images/johndoe.jpg",
+     "createdAt": "2023-01-01T00:00:00.000Z",
+     "updatedAt": "2023-01-01T00:00:00.000Z"
+    }
+  ]
   ```
 
 ### Update User
@@ -68,7 +172,7 @@
   ```json
   {
     "id": "60d21b4667d0d8992e610c85",
-    "username": "john.doe",
+    "username": "a24125634",
     "name": "Jonathan",
     "surname": "Doe",
     "email": "john_doe@example.com",
@@ -166,84 +270,6 @@
   }
   ```
 
-### Add User to Organization
-**Endpoint:** `POST /organizations/{organizationId}/users`
-- **Description:** Add a user to an organization.
-- **Request Body:**
-  ```json
-  {
-    "userId": "60d21b4667d0d8992e610c85"
-  }
-  ```
-- **Response:**
-  ```json
-  {
-    "message": "User added to the organization successfully."
-  }
-  ```
-
-### Get All Workspaces in Organization
-**Endpoint:** `GET /organizations/{organizationId}/workspaces`
-- **Description:** Retrieve all workspaces in an organization.
-- **Response:**
-  ```json
-  [
-    {
-      "id": "60d21b4c67d0d8992e610c87",
-      "name": "Development",
-      "organizationId": "60d21b4967d0d8992e610c86",
-      "createdBy": "60d21b4667d0d8992e610c85",
-      "users": ["60d21b4667d0d8992e610c85"],
-      "image": "https://example.com/images/development.jpg",
-      "createdAt": "2023-01-01T00:00:00.000Z",
-      "updatedAt": "2023-01-01T00:00:00.000Z"
-    },
-    {
-      "id": "60d21b4c67d0d8992e610c88",
-      "name": "Research",
-      "organizationId": "60d21b4967d0d8992e610c86",
-      "createdBy": "60d21b4767d0d8992e610c86",
-      "users": ["60d21b4767d0d8992e610c86"],
-      "image": "https://example.com/images/research.jpg",
-      "createdAt": "2023-02-01T00:00:00.000Z",
-      "updatedAt": "2023-02-01T00:00:00.000Z"
-    }
-  ]
-  ```
-
-### Get Users by Role in Organization
-**Endpoint:** `GET /organizations/{organizationId}/users`
-- **Description:** Retrieve all users in an organization with an optional role filter (admin, lecturer, or student).
-- **Query Parameters:**
-  - `role` (optional): Filter users by role (admin, lecturer, student).
-- **Response:**
-  ```json
-  [
-    {
-      "id": "60d21b4667d0d8992e610c85",
-      "username": "john.doe",
-      "name": "John",
-      "surname": "Doe",
-      "email": "johndoe@example.com",
-      "role": "admin",
-      "image": "https://example.com/images/johndoe.jpg",
-      "createdAt": "2023-01-01T00:00:00.000Z",
-      "updatedAt": "2023-01-01T00:00:00.000Z"
-    },
-    {
-      "id": "60d21b4767d0d8992e610c86",
-      "username": "jane.doe",
-      "name": "Jane",
-      "surname": "Doe",
-      "email": "janedoe@example.com",
-      "role": "student",
-      "image": "https://example.com/images/janedoe.jpg",
-      "createdAt": "2023-01-01T00:00:00.000Z",
-      "updatedAt": "2023-01-01T00:00:00.000Z"
-    }
-  ]
-  ```
-
 ## Workspace Management
 
 ### Create Workspace
@@ -321,67 +347,4 @@
   {
     "message": "Workspace deleted successfully."
   }
-  ```
-
-### Assign Lecturer to Workspace
-**Endpoint:** `POST /workspaces/{workspaceId}/lecturer`
-- **Description:** Assign a lecturer to a workspace.
-- **Request Body:**
-  ```json
-  {
-    "userId": "60d21b4667d0d8992e610c85"
-  }
-  ```
-- **Response:**
-  ```json
-  {
-    "message": "Lecturer assigned to the workspace successfully."
-  }
-  ```
-
-### Enroll Student in Workspace
-**Endpoint:** `POST /workspaces/{workspaceId}/students`
-- **Description:** Enroll a student in a workspace.
-- **Request Body:**
-  ```json
-  {
-    "userId": "60d21b4667d0d8992e610c85"
-  }
-  ```
-- **Response:**
-  ```json
-  {
-    "message": "Student enrolled in the workspace successfully."
-  }
-  ```
-
-### Get All Students Enrolled in Workspace
-**Endpoint:** `GET /workspaces/{workspaceId}/students`
-- **Description:** Retrieve all students enrolled in a workspace.
-- **Response:**
-  ```json
-  [
-    {
-      "id": "60d21b4867d0d8992e610c87",
-      "username": "alice.smith",
-      "name": "Alice",
-      "surname": "Smith",
-      "email": "alicesmith@example.com",
-      "role": "student",
-      "image": "https://example.com/images/alicesmith.jpg",
-      "createdAt": "2023-01-01T00:00:00.000Z",
-      "updatedAt": "2023-01-01T00:00:00.000Z"
-    },
-    {
-      "id": "60d21b4967d0d8992e610c88",
-      "username": "bob.jones",
-      "name": "Bob",
-      "surname": "Jones",
-      "email": "bobjones@example.com",
-      "role": "student",
-      "image": "https://example.com/images/bobjones.jpg",
-      "createdAt": "2023-01-01T00:00:00.000Z",
-      "updatedAt": "2023-01-01T00:00:00.000Z"
-    }
-  ]
   ```
