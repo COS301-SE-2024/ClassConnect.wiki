@@ -112,10 +112,6 @@ This architecture is particularly beneficial due to its ability to provide real-
 
 The Observer pattern is an ideal choice for our system due to its ability to handle real-time updates and scalability. It allows us to efficiently stream 3D data to all connected devices in a lesson, ensuring they all have the most up-to-date information. Devices can join or leave the lesson at any time, and the system will scale accordingly. This pattern promotes loose coupling, making the system more modular, flexible, and easier to maintain. By choosing the Observer pattern, we're setting our system up for success as we continue to develop and expand it.
 
-## Constraints
-
-No constraints mentioned.
-
 # Technology Requirements
 
 This explains the different technologies used to build **ClassConnect**:
