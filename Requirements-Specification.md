@@ -84,6 +84,11 @@ Real-time viewing and interaction capabilities for students, along with access t
 # Class diagram
 ![Joshua UML Class Diagram drawio](https://github.com/COS301-SE-2024/ClassConnect/assets/160778339/55ec3a9e-9363-4cce-9b5c-9bd479ae6cec)
 
+# Use case diagrams
+![Use Case Diagrams-Workspace Subsystem drawio](https://github.com/COS301-SE-2024/ClassConnect/assets/160778339/0c5676c5-ec28-4c97-b9d1-f3b4f52bc2ba)
+![Use Case Diagrams-User Management Subsystem drawio](https://github.com/COS301-SE-2024/ClassConnect/assets/160778339/ccc33d5d-9687-4586-9985-8972f4151a20)
+![Use Case Diagrams-Lesson Subsystem drawio](https://github.com/COS301-SE-2024/ClassConnect/assets/160778339/37ac2444-9ebc-41f1-84ec-bc2c08abe177)
+
 # Architectural requirements
 
 ## Quality Requirements
