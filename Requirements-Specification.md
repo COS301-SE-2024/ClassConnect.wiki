@@ -68,6 +68,7 @@ Real-time viewing and interaction capabilities for students, along with access t
 2.9 Students should be able to download learning material from the workspace.\
 2.10 Students should be able to view learning material that has been uploaded to the workspace.\
 2.11 Students should be able to mark documents that they would like to see appear more prominently on their page as their 'favourite'.
+![Joshua UML Class Diagram drawio](https://github.com/COS301-SE-2024/ClassConnect/assets/160778339/55ec3a9e-9363-4cce-9b5c-9bd479ae6cec)
 
 ## 3. 3D Environment Lessons
 
@@ -82,7 +83,6 @@ Real-time viewing and interaction capabilities for students, along with access t
 # Service Contracts
 
 # Class diagram
-![class diagram (dark)](https://github.com/COS301-SE-2024/ClassConnect/assets/162315978/d6bbcd65-591f-42fb-8028-9a5b34369d7b)
 
 # Architectural requirements
 
