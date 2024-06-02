@@ -112,6 +112,10 @@ This architecture is particularly beneficial due to its ability to provide real-
 
 The Observer pattern is an ideal choice for our system due to its ability to handle real-time updates and scalability. It allows us to efficiently stream 3D data to all connected devices in a lesson, ensuring they all have the most up-to-date information. Devices can join or leave the lesson at any time, and the system will scale accordingly. This pattern promotes loose coupling, making the system more modular, flexible, and easier to maintain. By choosing the Observer pattern, we're setting our system up for success as we continue to develop and expand it.
 
+### Chain of Responsibility
+
+We will construct an authentication chain inspired by frameworks like Spring Boot, loosely following the FIDO2 authentication approach. FIDO2, known for its passwordless login flow, relies on PKI to confirm a user's identity. The process begins with a user requesting a nonce value from our authentication server. The server replies with a newly generated nonce and stores it in the database. The user then signs the nonce with their private key, and the server verifies the signature against the user's identity. Upon successful verification, the server generates a token and sends it back to the user, who includes this token in subsequent requests for identification. We'll implement this using the Chain of Responsibility pattern. Initial handlers check if a nonce request was made; if so, they generate and store it, otherwise, they pass it to the next handler. Subsequent handlers verify if a sign-in nonce validation is attempted; if yes, they authenticate and respond to the user with either a fresh token or a failure message; if not, they pass it to the next handler. Further down the chain, we validate the token's authenticity; if valid, we proceed to the next handler; otherwise, we return an error to the user. Finally, assuming authentication and authorization, we process the user's request and send back the result.
+
 # Technology Requirements
 
 This explains the different technologies used to build **ClassConnect**:
