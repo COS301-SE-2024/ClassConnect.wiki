@@ -68,7 +68,6 @@ Real-time viewing and interaction capabilities for students, along with access t
 2.9 Students should be able to download learning material from the workspace.\
 2.10 Students should be able to view learning material that has been uploaded to the workspace.\
 2.11 Students should be able to mark documents that they would like to see appear more prominently on their page as their 'favourite'.
-![Joshua UML Class Diagram drawio](https://github.com/COS301-SE-2024/ClassConnect/assets/160778339/55ec3a9e-9363-4cce-9b5c-9bd479ae6cec)
 
 ## 3. 3D Environment Lessons
 
@@ -83,6 +82,7 @@ Real-time viewing and interaction capabilities for students, along with access t
 # Service Contracts
 
 # Class diagram
+![Joshua UML Class Diagram drawio](https://github.com/COS301-SE-2024/ClassConnect/assets/160778339/55ec3a9e-9363-4cce-9b5c-9bd479ae6cec)
 
 # Architectural requirements
 
@@ -108,9 +108,9 @@ This architecture is particularly beneficial due to its ability to provide real-
 
 ## Design Patterns
 
-### Observer Pattern
+### Template Pattern
 
-The Observer pattern is an ideal choice for our system due to its ability to handle real-time updates and scalability. It allows us to efficiently stream 3D data to all connected devices in a lesson, ensuring they all have the most up-to-date information. Devices can join or leave the lesson at any time, and the system will scale accordingly. This pattern promotes loose coupling, making the system more modular, flexible, and easier to maintain. By choosing the Observer pattern, we're setting our system up for success as we continue to develop and expand it.
+The template design pattern is crucial for this educational platform as it accommodates the varied roles and functionalities required by different types of users, such as administrators, lecturers, and students. By defining a template structure, the pattern ensures that common operations, such as user sign-up, lesson creation, and 3D environment interactions, are standardized while allowing specific customization for each user type. For instance, administrators need functionalities to manage users and create workspaces, lecturers require tools to construct and manage lessons with 3D models, and students need capabilities to attend and interact with these lessons. The template design pattern provides a skeleton of these processes, enabling code reuse and reducing redundancy, which enhances maintainability and scalability of the system. It ensures that the platform can efficiently manage the complex interactions and varying requirements of its user base while maintaining high performance and usability across different devices and browsers.
 
 ### Chain of Responsibility
 
