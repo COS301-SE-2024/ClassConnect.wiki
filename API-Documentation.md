@@ -23,7 +23,7 @@
     "username": "a24125634"
     "email": "johndoe@example.com",
     "role": "admin",
-    "organizations": [],
+    "organisations": [],
     "workspaces": [],
     "image": "https://example.com/images/johndoe.jpg",
     "createdAt": "2023-01-01T00:00:00.000Z",
@@ -51,7 +51,7 @@
     "surname": "Doe",
     "email": "johndoe@example.com",
     "role": "admin",
-    "organizations": ["60d21b4967d0d8992e610c86"],
+    "organisations": ["60d21b4967d0d8992e610c86"],
     "workspaces": ["60d21b4c67d0d8992e610c87"],
     "image": "https://example.com/images/johndoe.jpg",
     "createdAt": "2023-01-01T00:00:00.000Z",
@@ -86,7 +86,7 @@
     "surname": "Doe",
     "email": "johndoe@example.com",
     "role": "admin",
-    "organizations": ["60d21b4967d0d8992e610c86"],
+    "organisations": ["60d21b4967d0d8992e610c86"],
     "workspaces": [],
     "image": "https://example.com/images/johndoe.jpg",
     "createdAt": "2023-01-01T00:00:00.000Z",
@@ -106,7 +106,7 @@
     "surname": "Doe",
     "email": "johndoe@example.com",
     "role": "admin",
-    "organizations": ["60d21b4967d0d8992e610c86"],
+    "organisations": ["60d21b4967d0d8992e610c86"],
     "workspaces": ["60d21b4c67d0d8992e610c87"],
     "image": "https://example.com/images/johndoe.jpg",
     "createdAt": "2023-01-01T00:00:00.000Z",
@@ -133,7 +133,7 @@
       "surname": "Doe",
       "email": "johndoe@example.com",
       "role": "admin",
-      "organizations": ["60d21b4967d0d8992e610c86"],
+      "organisations": ["60d21b4967d0d8992e610c86"],
       "workspaces": ["60d21b4c67d0d8992e610c87"],
       "image": "https://example.com/images/johndoe.jpg",
       "createdAt": "2023-01-01T00:00:00.000Z",
@@ -146,7 +146,7 @@
      "surname": "Dude",
      "email": "johndoe@example.com",
      "role": "admin",
-     "organizations": ["60d21b4967d0d8992e610c86"],
+     "organisations": ["60d21b4967d0d8992e610c86"],
      "workspaces": ["60d21b4c67d0d8992e610c87"],
      "image": "https://example.com/images/johndoe.jpg",
      "createdAt": "2023-01-01T00:00:00.000Z",
@@ -177,7 +177,7 @@
     "surname": "Doe",
     "email": "john_doe@example.com",
     "role": "lecturer",
-    "organizations": ["60d21b4967d0d8992e610c86"],
+    "organisations": ["60d21b4967d0d8992e610c86"],
     "workspaces": ["60d21b4c67d0d8992e610c87"],
     "image": "https://example.com/images/jonathandoe.jpg",
     "createdAt": "2023-01-01T00:00:00.000Z",
@@ -195,11 +195,11 @@
   }
   ```
 
-## Organization Management
+## Organisation Management
 
-### Create Organization
-**Endpoint:** `POST /organizations`
-- **Description:** Create a new organization.
+### Create Organisation
+**Endpoint:** `POST /organisations`
+- **Description:** Create a new organisation.
 - **Request Body:**
   ```json
   {
@@ -221,9 +221,11 @@
   }
   ```
 
-### Get Organization
-**Endpoint:** `GET /organizations/{id}`
-- **Description:** Retrieve an organization's details.
+### Get Organisation
+**Endpoint:**
+
+ `GET /organisations/{id}`
+- **Description:** Retrieve an organisation's details.
 - **Response:**
   ```json
   {
@@ -237,9 +239,9 @@
   }
   ```
 
-### Update Organization
-**Endpoint:** `PUT /organizations/{id}`
-- **Description:** Update an organization's details.
+### Update Organisation
+**Endpoint:** `PUT /organisations/{id}`
+- **Description:** Update an organisation's details.
 - **Request Body:**
   ```json
   {
@@ -260,13 +262,13 @@
   }
   ```
 
-### Delete Organization
-**Endpoint:** `DELETE /organizations/{id}`
-- **Description:** Delete an organization.
+### Delete Organisation
+**Endpoint:** `DELETE /organisations/{id}`
+- **Description:** Delete an organisation.
 - **Response:**
   ```json
   {
-    "message": "Organization deleted successfully."
+    "message": "Organisation deleted successfully."
   }
   ```
 
@@ -279,7 +281,7 @@
   ```json
   {
     "name": "Development",
-    "organizationId": "60d21b4967d0d8992e610c86",
+    "organisationId": "60d21b4967d0d8992e610c86",
     "createdBy": "60d21b4667d0d8992e610c85",
     "image": "https://example.com/images/development.jpg"
   }
@@ -289,7 +291,7 @@
   {
     "id": "60d21b4c67d0d8992e610c87",
     "name": "Development",
-    "organizationId": "60d21b4967d0d8992e610c86",
+    "organisationId": "60d21b4967d0d8992e610c86",
     "createdBy": "60d21b4667d0d8992e610c85",
     "users": ["60d21b4667d0d8992e610c85"],
     "image": "https://example.com/images/development.jpg",
@@ -306,7 +308,7 @@
   {
     "id": "60d21b4c67d0d8992e610c87",
     "name": "Development",
-    "organizationId": "60d21b4967d0d8992e610c86",
+    "organisationId": "60d21b49667d0d8992e610c86",
     "createdBy": "60d21b4667d0d8992e610c85",
     "users": ["60d21b4667d0d8992e610c85"],
     "image": "https://example.com/images/development.jpg",
@@ -330,7 +332,7 @@
   {
     "id": "60d21b4c67d0d8992e610c87",
     "name": "Advanced Development",
-    "organizationId": "60d21b4967d0d8992e610c86",
+    "organisationId": "60d21b4967d0d8992e610c86",
     "createdBy": "60d21b4667d0d8992e610c85",
     "users": ["60d21b4667d0d8992e610c85"],
     "image": "https://example.com/images/advanced_development.jpg",
