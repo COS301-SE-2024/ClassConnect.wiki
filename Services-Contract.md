@@ -55,6 +55,23 @@ Here is the updated schema and example documents with "organisation" spelled wit
 }
 ```
 
+### Materials Collection
+
+#### Scema: 
+
+```json
+{
+    "_id": "string",
+    "type": "3D model",
+    "workspace_id": "string",
+    "lecturer_id": "string",
+    "title": "string",
+    "description": "string",
+    "file_path": "string",
+    "created_at": "datetime",
+    "updated_at": "datetime"
+}
+```
 
 # API Contract
 
@@ -410,3 +427,128 @@ Here is the updated schema and example documents with "organisation" spelled wit
     "message": "Workspace deleted successfully."
   }
   ```
+
+
+## Material Management
+
+
+#### 1. Create Material
+
+- **Endpoint:** `/materials`
+- **Method:** `POST`
+- **Description:** Creates a new material in the collection.
+- **Request Body:**
+  ```json
+  {
+      "type": "3D model",
+      "workspace_id": "string",
+      "lecturer_id": "string",
+      "title": "string",
+      "description": "string",
+      "file_path": "string"
+  }
+  ```
+- **Response:**
+  ```json
+  {
+      "_id": "string",
+      "type": "3D model",
+      "workspace_id": "string",
+      "lecturer_id": "string",
+      "title": "string",
+      "description": "string",
+      "file_path": "string",
+      "created_at": "datetime",
+      "updated_at": "datetime"
+  }
+  ```
+
+#### 2. Get Material by ID
+
+- **Endpoint:** `/materials/{id}`
+- **Method:** `GET`
+- **Description:** Retrieves a material by its ID.
+- **Request Parameters:**
+  - `id`: `string` (path parameter)
+- **Response:**
+  ```json
+  {
+      "_id": "string",
+      "type": "3D model",
+      "workspace_id": "string",
+      "lecturer_id": "string",
+      "title": "string",
+      "description": "string",
+      "file_path": "string",
+      "created_at": "datetime",
+      "updated_at": "datetime"
+  }
+  ```
+
+#### 3. Update Material
+
+- **Endpoint:** `/materials/{id}`
+- **Method:** `PUT`
+- **Description:** Updates an existing material.
+- **Request Parameters:**
+  - `id`: `string` (path parameter)
+- **Request Body:**
+  ```json
+  {
+      "type": "3D model",
+      "workspace_id": "string",
+      "lecturer_id": "string",
+      "title": "string",
+      "description": "string",
+      "file_path": "string"
+  }
+  ```
+- **Response:**
+  ```json
+  {
+      "_id": "string",
+      "type": "3D model",
+      "workspace_id": "string",
+      "lecturer_id": "string",
+      "title": "string",
+      "description": "string",
+      "file_path": "string",
+      "created_at": "datetime",
+      "updated_at": "datetime"
+  }
+  ```
+
+#### 4. Delete Material
+
+- **Endpoint:** `/materials/{id}`
+- **Method:** `DELETE`
+- **Description:** Deletes a material by its ID.
+- **Request Parameters:**
+  - `id`: `string` (path parameter)
+- **Response:**
+  ```json
+  {}
+  ```
+
+#### 5. List All Materials
+
+- **Endpoint:** `/materials`
+- **Method:** `GET`
+- **Description:** Retrieves a list of all materials.
+- **Response:**
+  ```json
+  [
+      {
+          "_id": "string",
+          "type": "3D model",
+          "workspace_id": "string",
+          "lecturer_id": "string",
+          "title": "string",
+          "description": "string",
+          "file_path": "string",
+          "created_at": "datetime",
+          "updated_at": "datetime"
+      }
+  ]
+  ```
+
