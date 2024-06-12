@@ -55,9 +55,9 @@ Here is the updated schema and example documents with "organisation" spelled wit
 }
 ```
 
-### Materials Collection
+## Materials Collection
 
-#### Scema: 
+### Schema: 
 
 ```json
 {
