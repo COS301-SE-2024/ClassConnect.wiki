@@ -10,3 +10,7 @@ This document outlines the software requirements specification for **ClassConnec
 ## [Services Contract](Services-Contract)
 
 This document outlines all the Database Design, API endpoints, request and response format for **ClassConnect**.
+
+## [Architectural Requirements](Architectural-Requirements)
+
+This document outlines all the architectural requirements for **ClassConnect**.
