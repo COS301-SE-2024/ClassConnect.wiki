@@ -527,7 +527,9 @@ Here is the updated schema and example documents with "organisation" spelled wit
   - `id`: `string` (path parameter)
 - **Response:**
   ```json
-  {}
+  {
+    "message": "Learning Material deleted successfully"
+  }
   ```
 
 #### 5. List All Materials
