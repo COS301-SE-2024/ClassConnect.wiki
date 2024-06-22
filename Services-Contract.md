@@ -93,20 +93,7 @@ Here is the updated schema and example documents with "organisation" spelled wit
   ```
 - **Response:**
   ```json
-  {
-    "id": "60d21b4667d0d8992e610c85",
-    "name": "John",
-    "surname": "Doe",
-    "username": "a24125634"
-    "email": "johndoe@example.com",
-    "role": "admin",
-    "organisations": [],
-    "workspaces": [],
-    "image": "https://example.com/images/johndoe.jpg",
-    "createdAt": "2023-01-01T00:00:00.000Z",
-    "updatedAt": "2023-01-01T00:00:00.000Z",
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9"
-  }
+  {"messaage": "User created successfully"}
   ```
 
 ### Sign In
@@ -122,17 +109,13 @@ Here is the updated schema and example documents with "organisation" spelled wit
 - **Response:**
   ```json
   {
-    "id": "60d21b4667d0d8992e610c85",
     "username": "a24125634",
     "name": "John",
     "surname": "Doe",
-    "email": "johndoe@example.com",
     "role": "admin",
     "organisations": ["60d21b4967d0d8992e610c86"],
     "workspaces": ["60d21b4c67d0d8992e610c87"],
     "image": "https://example.com/images/johndoe.jpg",
-    "createdAt": "2023-01-01T00:00:00.000Z",
-    "updatedAt": "2023-01-01T00:00:00.000Z",
     "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9"
   }
   ```
@@ -192,14 +175,8 @@ Here is the updated schema and example documents with "organisation" spelled wit
   ```
 
 ### Get Users
-**Endpoint:** `GET /users/`
+**Endpoint:** `GET /users?organisation=orgid`
 - **Description:** Retrieve a list users details depending on the filter
-- **Request Body:**
-  ```json
-  {
-    "organisation": "60d21b4967d0d8992e610c86",
-  }
-  ```
 - **Response:**
   ```json
   [
@@ -393,6 +370,34 @@ Here is the updated schema and example documents with "organisation" spelled wit
     "updatedAt": "2023-01-01T00:00:00.000Z"
   }
   ```
+### Get Workspaces
+**Endpoint:** `GET /workspaces?organisation=orgid`
+- **Description:** Retrieve a list workspaces details depending on the filter
+- **Response:**
+```json
+[
+  {
+    "id": "60d21b4c67d0d8992e610c87",
+    "name": "Development",
+    "organisationId": "60d21b49667d0d8992e610c86",
+    "createdBy": "60d21b4667d0d8992e610c85",
+    "users": ["60d21b4667d0d8992e610c85"],
+    "image": "https://example.com/images/development.jpg",
+    "createdAt": "2023-01-01T00:00:00.000Z",
+    "updatedAt": "2023-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "60d21b4c67d0d8992a610c87",
+    "name": "Science",
+    "organisationId": "60d21b49667d0d8992e610c86",
+    "createdBy": "60d21b4667d0d8992e610c85",
+    "users": ["60d21b4667d0d8992e610c85"],
+    "image": "https://example.com/images/development.jpg",
+    "createdAt": "2023-01-01T00:00:00.000Z",
+    "updatedAt": "2023-01-01T00:00:00.000Z"
+  }
+]
+```
 
 ### Update Workspace
 **Endpoint:** `PUT /workspaces/{id}`
