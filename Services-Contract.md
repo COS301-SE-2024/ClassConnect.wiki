@@ -1,77 +1,58 @@
-# Databse Design
-Here is the updated schema and example documents with "organisation" spelled with an "s":
+# Database Schema
 
-## Users Collection
+## User Collection
 
-### Schema:
+| Field | Type | Required | Description |
+|-------|------|-------------------|-------------|
+| _id | ObjectId | True | Unique identifier for the user |
+| name | String | True | User's first name |
+| surname | String | True | User's last name |
+| username | String | True | User's chosen username |
+| email | String | True | User's email address |
+| password | String | True | User's hashed password |
+| image | URL | False | URL or path to user's profile image |
+| role | String | True | User's role in the system |
+| organisation | ObjectId | False | Array of organisation IDs the user belongs to |
+| workspaces | List[ObjectId] | False | Array of workspace IDs the user has access to |
+| createdAt | Date | True | Timestamp of user creation |
+| updatedAt | Date | True | Timestamp of last user update |
 
-```json
-{
-  "_id": "ObjectId",
-  "name": "String",
-  "surname": "String",
-  "username": "String",
-  "email": "String",
-  "password": "String",
-  "image": "String",
-  "role": "String",
-  "organisations": ["ObjectId"],
-  "workspaces": ["ObjectId"],
-  "createdAt": "Date",
-  "updatedAt": "Date"
-}
-```
+## Organisation Collection
 
+| Field | Type | Required | Description |
+|-------|------|-------------------|-------------|
+| _id | ObjectId | True | Unique identifier for the organisation |
+| name | String | True | Organisation's name |
+| image | URL | False | URL or path to organisation's logo |
+| createdBy | ObjectId | True | ID of the user who created the organisation |
+| createdAt | Date | True | Timestamp of organisation creation |
+| updatedAt | Date | True | Timestamp of last organisation update |
 
-## Organisations Collection
+## Workspace Collection
 
-### Schema:
+| Field | Type | Required | Description |
+|-------|------|-------------------|-------------|
+| _id | ObjectId | True | Unique identifier for the workspace |
+| name | String | True | Workspace's name |
+| image | URL | False | URL or path to workspace's image |
+| owner | ObjectId | True | ID of the user who owns the workspace |
+| organisation | ObjectId | True | ID of the organisation the workspace belongs to |
+| createdAt | Date | True | Timestamp of workspace creation |
+| updatedAt | Date | True | Timestamp of last workspace update |
 
-```json
-{
-  "_id": "ObjectId",
-  "name": "String",
-  "image": "String",
-  "createdBy": "ObjectId",
-  "createdAt": "Date",
-  "updatedAt": "Date"
-}
-```
+## Material Collection
 
-
-## Workspaces Collection
-
-### Schema:
-
-```json
-{
-  "_id": "ObjectId",
-  "name": "String",
-  "image": "String",
-  "owner": "ObjectId",
-  "organisation": "ObjectId",
-  "createdAt": "Date",
-  "updatedAt": "Date"
-}
-```
-
-## Materials Collection
-
-### Schema: 
-
-```json
-{
-    "_id": "string",
-    "type": "3D model",
-    "workspace_id": "string",
-    "lecturer_id": "string",
-    "title": "string",
-    "description": "string",
-    "file_path": "string",
-    "created_at": "datetime",
-    "updated_at": "datetime"
-}
-```
+| Field | Type | Required | Description |
+|-------|------|-------------------|-------------|
+| _id | String | True | Unique identifier for the material |
+| type | String | True | Type of material (e.g., "3D model") |
+| workspace_id | ObjectId | True | ID of the workspace the material belongs to |
+| lecturer_id | ObjectId | True | ID of the lecturer who created the material |
+| title | String | True | Title of the material |
+| description | String | False | Description of the material |
+| file_path | URL | True | Path to the material file |
+| createdAt | Date | True | Timestamp of material creation |
+| updatedAt | Date | True | Timestamp of last material update |
 
 # API Contract
 
