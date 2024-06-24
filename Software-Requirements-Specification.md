@@ -143,3 +143,7 @@ This explains the different technologies used to build **ClassConnect**:
 
 ## Making it available to everyone:
 * **App Service**: This is what deploys the web application, ensuring it runs smoothly and can handle more users if needed.
+
+# Appendix
+
+(Software Requirements Specification)[Software-Requirements-Specification-V1]
