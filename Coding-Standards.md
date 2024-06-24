@@ -47,7 +47,7 @@ function add(a, b) {
 -	Inline Comments: Use single-line comments (//) for brief explanations or to clarify complex logic.
 let result = calculateResult(); // Compute the result based on the inputs
 
-Linter and Formatting Tools
+#### Linter and Formatting Tools
 -	ESLint: Ensures code quality and adherence to coding standards.
 -	Configuration: .eslintrc.json
 -	Extends recommended settings from popular style guides (e.g., Airbnb, Google).
