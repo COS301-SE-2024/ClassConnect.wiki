@@ -24,7 +24,7 @@ The chosen architectural design strategy is design based on **quality requiremen
 
 # Architectural Design and Pattern
 
-# Technology Choices
+# Technology Choices (Demo 1)
 
 ## User Interface
 ### SvelteKit
