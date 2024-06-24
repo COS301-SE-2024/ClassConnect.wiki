@@ -146,4 +146,4 @@ This explains the different technologies used to build **ClassConnect**:
 
 # Appendix
 
-(Software Requirements Specification)[Software-Requirements-Specification-V1]
+[Software Requirements Specification](Software-Requirements-Specification-V1)
