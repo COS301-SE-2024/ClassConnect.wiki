@@ -1,6 +1,6 @@
 # Coding Standards
 
-### Repository File Structure
+## Repository File Structure
 The repository of ClassConnect follows a monorepo structure and is organized to separate concerns and improve maintainability:
 -	.github/: Contains GitHub-specific configurations such as workflows for continuous integration and templates for issues and pull requests.
 -	resources/: Houses static assets like images, stylesheets, and fonts. This ensures that all resources are centrally located and easily accessible.
@@ -13,15 +13,15 @@ The repository of ClassConnect follows a monorepo structure and is organized to 
 -	CONTRIBUTING.md: Guidelines for contributing to the project.
 -	README.md: Provides an overview of the project, setup instructions, and usage details.
 
-Conventions and Styles
-1. Naming Conventions:
+## Conventions and Styles
+### 1. Naming Conventions:
 -	Classes: Use PascalCase. Each word starts with a capital letter (e.g UserProfile, ClassManager).
 -	Functions: Use camelCase. The first word starts with a lowercase letter, and each subsequent word starts with a capital letter (e.g., getUsername, calculateScore).
 -	Variables: Use camelCase similar to functions (e.g., userName, totalCount).
 -	Constants: Use UPPER_CASE with underscores to separate words (e.g., MAX_USERS, API_ENDPOINT).
-2. Indentation:
+### 2. Indentation:
 -	Use 2 spaces for each level of indentation. This ensures consistency and readability across different editors and environments.
-3. Braces:
+### 3. Braces:
 -	Opening braces { are placed on the same line as the statement (K&R style), with closing braces } aligned with the corresponding opening statement.
 -	Example:
 ```ts
@@ -33,7 +33,7 @@ function exampleFunction() {
    }
 }
 ```
-4. Comments:
+### 4. Comments:
 -	JSDoc: Use JSDoc style comments for documenting functions, methods, and classes. This helps in generating documentation and understanding code functionality.
 /**
  * Calculates the sum of two numbers.
