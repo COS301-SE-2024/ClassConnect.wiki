@@ -78,8 +78,9 @@ Real-time viewing and interaction capabilities for students, along with access t
 3.5 Lecturers should be able to set the permission of who can communicate by voice.\
 3.6 Lecturers should be able to set the permission of who can communicate by typing.
 
-
 # Service Contracts
+
+[Service Contracts](Service-Contracts)
 
 # Class diagram
 ![Joshua UML Class Diagram drawio](https://github.com/COS301-SE-2024/ClassConnect/assets/160778339/55ec3a9e-9363-4cce-9b5c-9bd479ae6cec)
