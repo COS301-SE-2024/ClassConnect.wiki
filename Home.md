@@ -11,7 +11,7 @@ This document outlines the software requirements specification for **ClassConnec
 
 This document outlines all the Database Design, API endpoints, request and response format for **ClassConnect**.
 
-## [Architectural Requirements](Architectural-Requirements)
+## [Architectural Requirements (Demo 1)](Architectural-Requirements-(-Demo-1))
 
 This document outlines all the architectural requirements for **ClassConnect**.
 
