@@ -24,6 +24,12 @@ The chosen architectural design strategy is design based on **quality requiremen
 
 # Architectural Design and Pattern
 
+## Client-Server
+![Client-Server Diagram](https://github.com/COS301-SE-2024/ClassConnect/assets/162315978/7d1f434a-01c8-43b6-8a90-9c75ff8eab33)
+
+## Peer-to-Peer
+![Peer-to-Peer Diagram](https://github.com/COS301-SE-2024/ClassConnect/assets/162315978/343c2b0d-df29-4055-a8b2-2b0e832641d2)
+
 # Technology Choices
 
 ## Options
