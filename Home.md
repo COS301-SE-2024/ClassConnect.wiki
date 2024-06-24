@@ -14,3 +14,7 @@ This document outlines all the Database Design, API endpoints, request and respo
 ## [Architectural Requirements](Architectural-Requirements)
 
 This document outlines all the architectural requirements for **ClassConnect**.
+
+## [Coding Standards](Coding-Standards)
+
+This document outlines the coding standards setup for **ClassConnect**
