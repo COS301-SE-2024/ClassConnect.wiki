@@ -3,7 +3,8 @@
 Welcome to the official documentation for **ClassConnect**, an innovative educational platform that blends the traditional learning
 hub with a 3D learning environment.
 
-## [Requirements Specification](Requirements-Specification)
+## [Requirements Specification (Demo 1)](Requirements-Specification)
+## [Requirements Specification (Demo 2)](Requirements-Specification-(Demo-2))
 
 This document outlines the software requirements specification for **ClassConnect**.
 
