@@ -120,23 +120,22 @@ The system should ensure that 3D models are rendered smoothly on the viewing dev
 
 ## Architectural Patterns
 
-### Microservices
+### Service-Oriented Pattern
+**ClassConnect** will implement a service-oriented architecture to promote scalability and performance. The system will be divided into two main services: the Learning Hub and the 3D Environment. This approach allows for independent deployment, and scaling of each service.
 
-This architectural pattern is an excellent fit for our application due to its inherent capability for independent service development and deployment. Microservices allow each service to scale independently, which significantly enhances the scalability and performance of the application. These attributes align perfectly with our primary quality requirements, making Microservices an ideal choice for our system.
+### Client-Server Pattern
+**ClassConnect** will follow the client-server architectural pattern, with a centralized server application and multiple client applications (web browsers) connecting to it. This separates the concerns of providing services and rendering the user interface.
 
-### Event-Driven Architecture
-
-This architecture is particularly beneficial due to its ability to provide real-time updates. An Event-Driven system can handle a high volume of events, which significantly improves the performance and scalability of the application. The real-time updates and high-volume event handling capabilities of this architecture make it an ideal choice for our application.
+### Peer-to-Peer Pattern
+For the real-time communication in the 3D environment, a peer-to-peer (P2P) pattern using WebRTC will be used. This avoids the need for a central server to stream data to each client. Instead, clients will connect directly and stream environment updates between each other in a mesh network.
 
 ## Design Patterns
 
 ### Template Pattern
-
-The template design pattern is crucial for this educational platform as it accommodates the varied roles and functionalities required by different types of users, such as administrators, lecturers, and students. By defining a template structure, the pattern ensures that common operations, such as user sign-up, lesson creation, and 3D environment interactions, are standardized while allowing specific customization for each user type. For instance, administrators need functionalities to manage users and create workspaces, lecturers require tools to construct and manage lessons with 3D models, and students need capabilities to attend and interact with these lessons. The template design pattern provides a skeleton of these processes, enabling code reuse and reducing redundancy, which enhances maintainability and scalability of the system. It ensures that the platform can efficiently manage the complex interactions and varying requirements of its user base while maintaining high performance and usability across different devices and browsers.
+The template pattern standardizes common operations for different user roles (administrators, lecturers, students) while allowing customization. It defines a skeleton for processes like user sign-up, lesson creation, and 3D environment interactions, ensuring code reuse and reducing redundancy. This enhances maintainability and scalability, efficiently managing complex interactions and varying requirements across different devices and browsers.
 
 ### Chain of Responsibility
-
-We will construct an authentication chain inspired by frameworks like Spring Boot, loosely following the FIDO2 authentication approach. FIDO2, known for its passwordless login flow, relies on PKI to confirm a user's identity. The process begins with a user requesting a nonce value from our authentication server. The server replies with a newly generated nonce and stores it in the database. The user then signs the nonce with their private key, and the server verifies the signature against the user's identity. Upon successful verification, the server generates a token and sends it back to the user, who includes this token in subsequent requests for identification. We'll implement this using the Chain of Responsibility pattern. Initial handlers check if a nonce request was made; if so, they generate and store it, otherwise, they pass it to the next handler. Subsequent handlers verify if a sign-in nonce validation is attempted; if yes, they authenticate and respond to the user with either a fresh token or a failure message; if not, they pass it to the next handler. Further down the chain, we validate the token's authenticity; if valid, we proceed to the next handler; otherwise, we return an error to the user. Finally, assuming authentication and authorization, we process the user's request and send back the result.
+We'll implement a FIDO2-inspired authentication chain using the Chain of Responsibility pattern. The process involves nonce generation, user signature verification, and token-based authentication. Handlers in the chain manage nonce requests, sign-in validation, token authentication, and request processing. This approach ensures a secure, modular authentication flow that can be easily extended or modified as needed.
 
 ### Memento Pattern
 
@@ -146,21 +145,18 @@ The Memento Pattern can be effectively utilized in the ClassConnect project to i
 
 This explains the different technologies used to build **ClassConnect**:
 
-## For the user interface:
+## User interface:
 * **SvelteKit**: This is a modern and efficient framework that helps create **ClassConnect's** responsive and interactive design.
 * **Threlte**: This library combines 3D features (from Three.js) with SvelteKit, allowing for the creation of 3D elements within the educational platform.
 
-## Behind the scenes:
+## Backend:
 * **NestJS**: This is a framework for building the backend of **ClassConnect** using Node.js. It keeps the application well-organized and easy to maintain.
 
-## Making sure it works right:
+## Testing:
 * **Svelte Testing Library**: This is a tool for testing the individual parts (components) of the user interface.
 * **NestJS Testing**: This uses built-in NestJS tools to test how the application interacts with data (APIs).
 * **Cypress**: This is a more advanced tool for testing the entire user experience from start to finish.
 
-## Storing information:
+## Storage:
 * **Blob Storage**: This efficiently stores user data and any 3D elements used in **ClassConnect**.
 * **MongoDB Atlas**: This is the database that holds all of **ClassConnect's** information, chosen for its flexibility and ability to handle growth.
-
-## Making it available to everyone:
-* **App Service**: This is what deploys the web application, ensuring it runs smoothly and can handle more users if needed.
