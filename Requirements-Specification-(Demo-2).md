@@ -22,62 +22,59 @@ Real-time viewing and interaction capabilities for students, along with access t
 
 # User Stories
 ## Admin
-- As an Administrator, I should be able to manage and add different organisations to the platform with ease.
-- As an Administrator, I should be able to control which people I can add to the organisation and who I also remove from it. The people I should be able to add would be academic staff and students.
-- As an Administrator, I should be able to control the permissions that the people I add to the organisation have.
-- As an Administrator, I should be able to add and remove workspaces that will be used by the staff and the students.
+As an Administrator, I should be able to:
+- manage and add different organisations to the platform with ease.
+- control which people I can add to the organisation and who I also remove from it. The people I should be able to add would be academic staff and students.
+- control the permissions that the people I add to the organisation have.
+- add and remove workspaces that will be used by the staff and the students.
 
 ## Lecturer
-- As a lecturer, I should be able to create a workspace where I can upload study material and plan lessons for the students of the courses I coordinate.
-- As a lecturer, I should be able to make edits to the information regarding the documents that I upload.
-- As a lecturer, I should be able to freely manipulate the 3D objects during my lessons to help the students better visualize certain topics that may seem complex or complicated.
-- As a lecturer, I should be able to communicate with my students so that any questions that arise during a lesson can be promptly answered. I would like the ability to remove anybody from my class who could be disrupting the lesson I am presenting.
-- As a lecturer, I should be able to record lectures to refer to for future use.
-- As a lecturer, I should be able to invite other lecturers and other academic staff to the classes I present so that they could present as well.
+As a lecturer, I should be able to:
+- create a workspace where I can upload study material and plan lessons for the students of the courses I coordinate.
+- make edits to the information regarding the documents that I upload.
+- freely manipulate the 3D objects during my lessons to help the students better visualize certain topics that may seem complex or complicated.
+- communicate with my students so that any questions that arise during a lesson can be promptly answered. I would like the ability to remove anybody from my class who could be disrupting the lesson I am presenting.
+- record lectures to refer to for future use.
+- invite other lecturers and other academic staff to the classes I present so that they could present as well.
 
 ## Student
-- As a student, I should be able to join the lessons that lecturers have set out for me and be able to download the relevant material from the lectures on any device I have available.
-- As a student, I should be able to communicate with the lecturer during the lessons to address any concerns or questions I have about the lecture.
-- As a student, I should be able to receive notifications of any new content related to the class that I am taking and view any announcements that the lecturer has prepared.
+As a student, I should be able to:
+- join the lessons that lecturers have set out for me and be able to download the relevant material from the lectures on any device I have available.
+- communicate with the lecturer during the lessons to address any concerns or questions I have about the lecture.
+- receive notifications of any new content related to the class that I am taking and view any announcements that the lecturer has prepared.
 
 # Functional Requirements
 
-## 1. Organisation Management
+## 1. Manage organisations and user roles:
+1.1 Create organisations \
+1.2 Add lecturers to organisations \
+1.3 Add students to organisations \
+1.4 Remove students from organisations \
+1.5 Remove lecturers from organisations \
+1.6 Enroll students into workspaces \
+1.7 Rename organisations \
+1.8 Remove organisations \
+1.9 Edit organisation details
 
-1.1 Administrators should be able to create organisations. \
-1.2 Administrators should be able to add lecturers to the organisation.\
-1.3 Administrators should be able to create organisations. \
-1.4 Administrators should be able to add students to the organisation. \
-1.5 Administrators should be able to remove students from organisations.\
-1.6 Administrators should be able to remove lecturers from organisations.\
-1.7 Administrators should be able to enroll students into a workspace.\
-1.8 Administrators should be able to rename organisations.\
-1.9 Administrators should be able to remove organisations.\
-1.10 Administrators should be able to edit the details of an organisation.
+## 2. Manage and interact with workspace content:
+2.1 Upload files to workspaces \
+2.2 Schedule lessons in workspaces \
+2.3 Edit uploaded document details \
+2.4 Upload 3D models for lessons \
+2.5 Access 3D models from workspaces and organisations \
+2.6 Share 3D models with organisations \
+2.7 Remove files from workspaces \
+2.8 Download learning materials \
+2.9 View uploaded learning materials \
+2.10 Mark documents as 'favourite' for prominence
 
-## 2. Workspace Management
-
-2.1 Lecturers should be able to upload files into the workspace.\
-2.2 Lecturers should be able to schedule lessons on the workspace.\
-2.3 Lecturers should be able to edit the details of the documents they upload.\
-2.4 Lecturers should be able to upload 3D models into the workspace for lessons.\
-2.5 Lecturers should be able to access 3D models from the workspace.\
-2.6 Lecturers should be able to access 3D models from the organisation.\
-2.7 3D models should be able to be shared with the organisation.\
-2.8 Lecturers should be able to remove files from the workspace.\
-2.9 Students should be able to download learning material from the workspace.\
-2.10 Students should be able to view learning material that has been uploaded to the workspace.\
-2.11 Students should be able to mark documents that they would like to see appear more prominently on their page as their 'favourite'.
-
-## 3. 3D Environment Lessons
-
-3.1 Students should be able to join the lessons.\
-3.2 Students should be able to view the 3D environment in real-time.\
-3.3 Students should be notified about a lesson taking place.\
-3.4 Students should have a sandbox to freely manipulate 3D objects in.\
-3.5 Lecturers should be able to set the permission of who can communicate by voice.\
-3.6 Lecturers should be able to set the permission of who can communicate by typing.
-
+## 3. Facilitate 3D lessons and interactions:
+3.1 Join lessons \
+3.2 View 3D environments in real-time \
+3.3 Send lesson notifications \
+3.4 Provide sandbox for 3D object manipulation \
+3.5 Set voice communication permissions \
+3.6 Set text communication permissions
 
 # Service Contracts
 
@@ -85,9 +82,15 @@ Real-time viewing and interaction capabilities for students, along with access t
 ![COS301 UML Class Diagram (1) drawio](https://github.com/COS301-SE-2024/ClassConnect/assets/160778339/5ee28dc2-a76a-443f-bf38-f9797d8833db)
 
 # Use case diagrams
-![Use Case Diagrams-Lesson Subsystem drawio](https://github.com/COS301-SE-2024/ClassConnect/assets/160778339/6c4a3752-c47e-4d28-a649-6d23481fade9)
-![Use Case Diagrams-User Management Subsystem drawio](https://github.com/COS301-SE-2024/ClassConnect/assets/160778339/5e795faf-9cbb-4552-92be-739d0c15e1c5)
+
+## Authentication Subsystem
+<div >
 ![Use Case Diagrams (1)-Authentication Subsystem drawio](https://github.com/COS301-SE-2024/ClassConnect/assets/160778339/4a8d74b9-be65-4c5d-a2dd-614890c8cd19)
+
+## User Management Subsystem
+![Use Case Diagrams-User Management Subsystem drawio](https://github.com/COS301-SE-2024/ClassConnect/assets/160778339/5e795faf-9cbb-4552-92be-739d0c15e1c5)
+
+## Online Lesson Subsystem
 ![Use Case Diagrams (1)-Lesson Subsystem drawio](https://github.com/COS301-SE-2024/ClassConnect/assets/160778339/5e97b7c5-533a-427a-9cfa-490663b8db4c)
 
 # Architectural requirements
