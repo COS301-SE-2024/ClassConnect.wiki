@@ -7,7 +7,7 @@ hub with a 3D learning environment.
 
 This document outlines the software requirements specification for **ClassConnect**.
 
-## [Services Contract](Services-Contract)
+## [Service Contracts](Service-Contracts)
 
 This document outlines all the Database Design, API endpoints, request and response format for **ClassConnect**.
 
