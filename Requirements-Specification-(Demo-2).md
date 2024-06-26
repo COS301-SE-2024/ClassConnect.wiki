@@ -79,19 +79,32 @@ As a student, I should be able to:
 # Service Contracts
 
 # UML Class diagram
-![COS301 UML Class Diagram (1) drawio](https://github.com/COS301-SE-2024/ClassConnect/assets/160778339/5ee28dc2-a76a-443f-bf38-f9797d8833db)
 
-# Use case diagrams
+<a href="https://github.com/COS301-SE-2024/ClassConnect/assets/162315978/c43c3728-e93c-4ffd-a23c-e0d100c241bf" target="_blank">
+    <img src="https://github.com/COS301-SE-2024/ClassConnect/assets/162315978/c43c3728-e93c-4ffd-a23c-e0d100c241bf" alt="Class Diagram" style="object-fit: contain;" />
+</a>
+
+# Use Case Diagrams
 
 ## Authentication Subsystem
-<div >
-![Use Case Diagrams (1)-Authentication Subsystem drawio](https://github.com/COS301-SE-2024/ClassConnect/assets/160778339/4a8d74b9-be65-4c5d-a2dd-614890c8cd19)
+<a href="https://github.com/COS301-SE-2024/ClassConnect/assets/162315978/6ad49699-612f-4793-ae94-48efd635dd99" target="_blank">
+    <img src="https://github.com/COS301-SE-2024/ClassConnect/assets/162315978/6ad49699-612f-4793-ae94-48efd635dd99" alt="Authentication Subsystem" width="630" height="760" style="object-fit: contain;" />
+</a>
 
-## User Management Subsystem
-![Use Case Diagrams-User Management Subsystem drawio](https://github.com/COS301-SE-2024/ClassConnect/assets/160778339/5e795faf-9cbb-4552-92be-739d0c15e1c5)
+## Organisation Subsystem
+<a href="https://github.com/COS301-SE-2024/ClassConnect/assets/162315978/10263239-a81b-42aa-a28b-14e40e3ee9d4" target="_blank">
+    <img src="https://github.com/COS301-SE-2024/ClassConnect/assets/162315978/10263239-a81b-42aa-a28b-14e40e3ee9d4" alt="Organisation Subsystem" width="630" height="850" style="object-fit: contain;" />
+</a>
+
+## Workspace Subsystem
+<a href="https://github.com/COS301-SE-2024/ClassConnect/assets/162315978/f1e0314f-fbf6-49fa-b2aa-2342f133fa1e" target="_blank">
+    <img src="https://github.com/COS301-SE-2024/ClassConnect/assets/162315978/f1e0314f-fbf6-49fa-b2aa-2342f133fa1e" alt="Workspace Subsystem" width="630" height="850" style="object-fit: contain;" />
+</a>
 
 ## Online Lesson Subsystem
-![Use Case Diagrams (1)-Lesson Subsystem drawio](https://github.com/COS301-SE-2024/ClassConnect/assets/160778339/5e97b7c5-533a-427a-9cfa-490663b8db4c)
+<a href="https://github.com/COS301-SE-2024/ClassConnect/assets/162315978/09454f00-9fe7-4050-90ce-25f8916a0f96" target="_blank">
+    <img src="https://github.com/COS301-SE-2024/ClassConnect/assets/162315978/09454f00-9fe7-4050-90ce-25f8916a0f96" alt="Lesson Subsystem" width="800" height="1600" style="object-fit: contain;" />
+</a>
 
 # Architectural requirements
 
