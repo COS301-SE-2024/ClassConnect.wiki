@@ -78,6 +78,8 @@ As a student, I should be able to:
 
 # Service Contracts
 
+Link to [Service Contracts](Service-Contracts)
+
 # UML Class diagram
 
 <a href="https://github.com/COS301-SE-2024/ClassConnect/assets/162315978/c43c3728-e93c-4ffd-a23c-e0d100c241bf" target="_blank">
@@ -118,6 +120,15 @@ The system must be designed to efficiently stream 3D information to all connecte
 
 The system should ensure that 3D models are rendered smoothly on the viewing device, with a focus on maintaining a consistent frame rate to prevent any perceived choppiness. This means that the system should be capable of real-time rendering of 3D models without dropping frames.
 
+### Usability
+The system should be intuitive and easy to use for both lecturers and students, regardless of their technical expertise. As **ClassConnect** aims to enhance the learning experience, a user-friendly interface is crucial for widespread adoption and effective use in educational settings.
+
+### Availability
+The platform should maintain high uptime and be accessible to users whenever needed, as educational activities often have strict schedules. **ClassConnect** should aim for 99.9% availability to ensure that classes and learning materials are accessible at all times.
+
+### Security
+The system must implement robust security measures to protect user data, intellectual property, and ensure the integrity of the learning environment. As **ClassConnect** will handle sensitive educational information, strong security protocols are essential to maintain trust and comply with data protection regulations.
+
 ## Architectural Patterns
 
 ### Service-Oriented Pattern
@@ -138,7 +149,6 @@ The template pattern standardizes common operations for different user roles (ad
 We'll implement a FIDO2-inspired authentication chain using the Chain of Responsibility pattern. The process involves nonce generation, user signature verification, and token-based authentication. Handlers in the chain manage nonce requests, sign-in validation, token authentication, and request processing. This approach ensures a secure, modular authentication flow that can be easily extended or modified as needed.
 
 ### Memento Pattern
-
 The Memento Pattern can be effectively utilized in the ClassConnect project to implement an undo feature for manipulating 3D models. The Originator, in this case, would be the 3D model, which can save its state to a Memento object and restore its state from a Memento. The Memento object acts as an immutable snapshot of the model's state at a particular point in time. The Caretaker manages these Memento objects, storing and retrieving them as needed without examining their contents. By capturing and restoring the state of the 3D model through Memento objects, ClassConnect can maintain a history of changes and allow users to undo and redo modifications to the model, ensuring smooth and reversible operations while preserving encapsulation.
 
 # Technology Requirements
@@ -160,3 +170,7 @@ This explains the different technologies used to build **ClassConnect**:
 ## Storage:
 * **Blob Storage**: This efficiently stores user data and any 3D elements used in **ClassConnect**.
 * **MongoDB Atlas**: This is the database that holds all of **ClassConnect's** information, chosen for its flexibility and ability to handle growth.
+
+# Appendix
+
+[Software Requirements Specification V1](SRS-V1)
