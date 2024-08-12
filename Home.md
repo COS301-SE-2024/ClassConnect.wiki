@@ -18,3 +18,7 @@ This document outlines all the architectural requirements for **ClassConnect**
 ## [Coding Standards](Coding-Standards)
 
 This document outlines the coding standards setup for **ClassConnect**
+
+## [Technical Install Manual](https://github.com/COS301-SE-2024/ClassConnect/wiki/Technical-Install-Manual)
+
+This document outlines the technical install for **ClassConnect**
