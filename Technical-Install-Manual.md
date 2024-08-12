@@ -30,7 +30,7 @@
 
 #### 3. Install Bun
 
-* BUn is used as the package manager for this project. Install Bun globally using npm:
+* Bun is used as the package manager for this project. Install Bun globally using npm:
 
 ```bash
   npm install -g bun
