@@ -38,7 +38,6 @@ After successfully signing in, you will be greeted with a page that has a sideba
 * Lecturers
 * Students
 * Profile
-* Settings
 * FAQ
 
 ### Dashboard
@@ -55,6 +54,15 @@ Workspaces are where lecturers and students that are added to the organisation w
 As an administrator the you should be able to add, edit and delete workspaces.
 
 ### Admins, Lecturers and Students.
+Through separate buttons, you are able to add, edit, remove users from the organisation. While adding, and editing lecturers and students you will be able to add and remove students and lecturers from workspaces.
+
+### Profile
+You are able to adjust various general details such name, surname and password.
+
+### FAQ
+If you would like a more general explanation on certain aspects of the platform, the FAQ is available to look at a glance for reference
+
+
 
 
 
