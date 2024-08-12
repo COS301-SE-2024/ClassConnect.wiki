@@ -42,6 +42,21 @@ After successfully signing in, you will be greeted with a page that has a sideba
 * FAQ
 
 ### Dashboard
+The dashboard contains relevant data that the user requires as at glance. Statistical data such as the percentage of users active on the platform on any the given day, the announcements that have been made by or received by other admins, information on upcoming events and admission letters.
+
+### Announcements
+Announcements can be created by an administrator which will be sent to all other relevant participants of the oraganisation including other admins, lecturers and students. Announcements can be used to report or notify other users on information is that affect the entire oraganisation.
+
+### Organisation
+In order to utilize many of the useful features of the on the platform you will first need create an organisation. Once an organisation is created you will be able to add other admins, lecturers and students. You will then also be able to add relevant users to workspaces where they would be able to interact with the learning materials added to your organisation.
+
+### Workspaces
+Workspaces are where lecturers and students that are added to the organisation will able be to interact with the learning material from the organisation.
+As an administrator the you should be able to add, edit and delete workspaces.
+
+### Admins, Lecturers and Students.
+
+
 
 
 
