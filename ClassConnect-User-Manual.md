@@ -63,6 +63,10 @@ You are able to adjust various general details such name, surname and password.
 If you would like a more general explanation on certain aspects of the platform, the FAQ is available to look at a glance for reference
 
 
+## Lecturer
+As a lecuterer you will be able to manage the content that form part of the workspace that you have been assigned.
+
+
 
 
 
