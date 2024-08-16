@@ -76,14 +76,23 @@ The sidebar should have the following listed:
 * Profile/Settings
 * FAQ
 
-### Workspaces
-This is where you will have all the workspaces that you have been assigned to. In order to make use of a workspace, click on a workspace to get started making use of the some of the features available in workpsaces.
-
 ### Announcements
-On the Announcemnts page (outside the workspace), you will be able to view announcements that are made by the administrators of your organisation.
+On the Announcements page (outside the workspace), you will be able to view announcements that are made by the administrators of your organisation.
 
 ### Settings
-The Settings page allows you to
+The Settings page allows you to change your various lecturer details such as your name, surname, password and profile photo.
+
+### FAQ
+If you would like a more general explanation on certain aspects of the platform, the FAQ is available to look at a glance for reference as a lecturer.
+
+### Workspaces
+This is where you will have all the workspaces that you have been assigned to. In order to make use of a workspace, click on a workspace to get started making use of the some of the features available in workspaces.
+
+
+### Within A Workspace
+Within the workspace, you will notice that the Sidebar has additional links to pages that would be of interest as lecturer of the workspace.
+
+
 
 
 
