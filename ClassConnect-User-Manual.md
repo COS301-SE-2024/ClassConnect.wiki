@@ -64,7 +64,26 @@ If you would like a more general explanation on certain aspects of the platform,
 
 
 ## Lecturer
-As a lecuterer you will be able to manage the content that form part of the workspace that you have been assigned.
+As a lecturer you will be able to manage the content that form part of the workspace that you have been assigned. Upon logging in, you should see:
+1. The workpaces that have been assigned to you.
+2. A side bar, that will navigate you to various pages, that take place outside a specified workspace.
+
+### The Sidebar
+The sidebar should have the following listed:
+
+* Workspaces
+* Announcements
+* Profile/Settings
+* FAQ
+
+### Workspaces
+This is where you will have all the workspaces that you have been assigned to. In order to make use of a workspace, click on a workspace to get started making use of the some of the features available in workpsaces.
+
+### Announcements
+On the Announcemnts page (outside the workspace), you will be able to view announcements that are made by the administrators of your organisation.
+
+### Settings
+The Settings page allows you to
 
 
 
