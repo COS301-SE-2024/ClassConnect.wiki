@@ -90,7 +90,20 @@ This is where you will have all the workspaces that you have been assigned to. I
 
 
 ### Within A Workspace
-Within the workspace, you will notice that the Sidebar has additional links to pages that would be of interest as lecturer of the workspace.
+Within the workspace, you will notice that the Sidebar has additional links to pages that would be of interest as lecturer of the workspace.These includes the following:
+
+* Dashboard
+* Grades & Analytics
+* Announcements
+* Materials
+* Lessons
+* Quizzes
+* Environments
+
+### Dashboard (Lecturer)
+The dashboard is a page that links together information that a lecturer would want to be aware of at a glance. This includes received announcements, what is planned for the workspace schedule and the recent submissions made by students. Clicking 'View All' on any of the cards displayed will redirect to the relevant page that further expands to what's present in the dashboard.
+
+
 
 
 
