@@ -103,7 +103,8 @@ Within the workspace, you will notice that the Sidebar has additional links to p
 ### Dashboard (Lecturer)
 The dashboard is a page that links together information that a lecturer would want to be aware of at a glance. This includes received announcements, what is planned for the workspace schedule and the recent submissions made by students. Clicking 'View All' on any of the cards displayed will redirect to the relevant page that further expands to what's present in the dashboard.
 
-
+### Grades & Analytics
+The Grades & Analytics page is where you will be able to view submissions from the students who are part of the workspace.
 
 
 
