@@ -135,3 +135,4 @@ The chosen architectural design strategy is based on **quality requirements**. T
 **Reasoning for Final Choice:** MongoDB is selected as the primary database for **ClassConnect** due to its flexibility, scalability, and alignment with the platform’s need to handle dynamic and unstructured data. S3 is chosen for storing large media files and 3D assets, providing a reliable and scalable storage solution. While PostgreSQL offers robust relational capabilities, MongoDB’s document-oriented nature is better suited for the agile and scalable requirements of **ClassConnect**.
 
 # Appendix
+- [Architectural Requirements V1](AR-V1)
