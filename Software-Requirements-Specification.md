@@ -173,5 +173,5 @@ This explains the different technologies used to build **ClassConnect**:
 
 # Appendix
 
-[Software Requirements Specification V1](SRS-V1)
-[Software Requirements Specification V2](SRS-V2)
+- [Software Requirements Specification V1](SRS-V1)
+- [Software Requirements Specification V2](SRS-V2)
