@@ -26,6 +26,10 @@ The chosen architectural design strategy is based on **quality requirements**. T
 
 - **Maintainability**: The system architecture should allow for easy updates and extensions, with a clear separation of concerns between layers and services. Code should be modular and adhere to clean coding standards to facilitate long-term maintenance.
 
+# Architectural Design and Pattern
+
+
+
 # Technology Choices
 
 ## Meta-Frameworks
