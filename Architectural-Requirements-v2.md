@@ -1,22 +1,22 @@
 # Architectural Design Strategy
 
-The chosen architectural design strategy is based on **quality requirements**. This approach ensures that the system meets key quality attributes and non-functional requirements critical for **ClassConnect's** success. By prioritizing scalability, performance, security, maintainability, and usability, the architectural design is optimized to fulfill these needs.
+The chosen architectural design strategy is based on **quality requirements**. This approach ensures that the system meets key quality attributes and non-functional requirements critical for **ClassConnect's** success. By prioritising scalability, performance, security, maintainability, and usability, the architectural design is optimized to fulfill these needs.
 
 # Architectural Patterns
 
 - **Layered Pattern**: **ClassConnect** employs a layered architecture to promote separation of concerns, making the system easier to maintain and extend. Each layer has a specific role, ensuring that changes in one layer do not affect others.
 
-- **Service-Oriented Architecture (SOA)**: SOA is used to divide **ClassConnect** into loosely coupled services that can be independently deployed and scaled. This pattern enhances scalability and maintainability by allowing individual services to evolve without affecting the entire system.
+- **Service-Oriented Architecture (SOA)**: SOA is used to divide **ClassConnect** into loosely coupled services. This pattern enhances scalability by allowing individual services to evolve without affecting the entire system.
 
-- **Flux**: The Flux pattern is applied to manage the unidirectional data flow, particularly within the user interface layer. This ensures a predictable state management approach, improving the system's maintainability and ease of debugging.
+- **Flux**: The Flux pattern is applied to manage the unidirectional data flow, particularly within the user interface layer. This ensures a predictable state management approach.
 
 - **Peer-to-Peer (P2P)**: The P2P pattern is utilized for real-time communication within the 3D learning environment. By enabling direct client-to-client connections, this pattern improves scalability and performance, as there is no need for a central server to mediate these interactions.
 
 # Architectural Quality Requirements
 
-- **Scalability**: **ClassConnect** is designed to handle a large number of users across various educational institutions with minimal performance impact. It must support the ability to scale horizontally, particularly in handling millions of data requests and peer-to-peer connections. The system should scale to accommodate 50 million requests per second.
+- **Scalability**: **ClassConnect** is designed to handle a large number of users across various educational institutions with minimal performance impact. It must support the ability to scale horizontally, particularly in handling millions of data requests and peer-to-peer connections. The system should scale to accommodate 1 million requests per second.
 
-- **Performance**: The system must provide low-latency responses and support real-time operations, especially in the 3D environment. The goal is to ensure that critical operations, such as rendering and interaction with 3D models, complete in less than 200 milliseconds.
+- **Performance**: The system must provide low-latency responses and support real-time operations, especially in the 3D environment. The goal is to ensure that critical operations, such as rendering and interaction with 3D models, complete in less than 10 seconds.
 
 - **Usability**: **ClassConnect** should be intuitive and easy to use, with a focus on a seamless user experience across all devices. The user interface must be responsive and accessible, ensuring that users with varying levels of technical expertise can navigate and use the system effectively.
 
@@ -24,11 +24,9 @@ The chosen architectural design strategy is based on **quality requirements**. T
 
 - **Security**: Robust security measures must be implemented, including role-based access control (RBAC) and encryption of data both at rest and in transit. The system must comply with data protection regulations and protect sensitive educational data from unauthorized access.
 
-- **Maintainability**: The system architecture should allow for easy updates and extensions, with a clear separation of concerns between layers and services. Code should be modular and adhere to clean coding standards to facilitate long-term maintenance.
-
 # Architectural Design and Pattern
 
-
+![architectural diagram](https://github.com/user-attachments/assets/5641df30-4c0e-4a56-a784-9eee0f042512)
 
 # Technology Choices
 
