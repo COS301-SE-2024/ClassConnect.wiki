@@ -114,6 +114,11 @@ From the environments page you should be able to explore the various 3D environm
 ### Interactive
 This is where you can create course material in a tailored to go through a specific lesson plan that is had in mind.
 
+# Student 
+A student has similar but less privileged access to ClassConnect and certain aspects that are part of the platform. A student can interact with all aspects accessed by a lecturer, but with the limitation of only being able to view everything, and certain section related to the student.
+
+
+
 
 
 
