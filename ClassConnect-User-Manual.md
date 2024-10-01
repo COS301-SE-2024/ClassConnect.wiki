@@ -30,7 +30,6 @@ If you have signed up to ClassConnect via the previously mentioned sign up proce
 
 ## Admins
 After successfully signing in, you will be greeted with a page that has a sidebar with all the relevant pages that are accessible by an admin. The sidebar contains:
-* Dashboard
 * Announcemnts
 * Organisation
 * Workspaces
@@ -40,8 +39,6 @@ After successfully signing in, you will be greeted with a page that has a sideba
 * Profile
 * FAQ
 
-### Dashboard
-The dashboard contains relevant data that the user requires as at glance. Statistical data such as the percentage of users active on the platform on any the given day, the announcements that have been made by or received by other admins, information on upcoming events and admission letters.
 
 ### Announcements
 Announcements can be created by an administrator which will be sent to all other relevant participants of the oraganisation including other admins, lecturers and students. Announcements can be used to report or notify other users on information is that affect the entire oraganisation.
@@ -92,19 +89,36 @@ This is where you will have all the workspaces that you have been assigned to. I
 ### Within A Workspace
 Within the workspace, you will notice that the Sidebar has additional links to pages that would be of interest as lecturer of the workspace.These includes the following:
 
-* Dashboard
-* Grades & Analytics
+* Grades Centre
 * Announcements
 * Materials
 * Lessons
 * Quizzes
 * Environments
+* Interactive
 
-### Dashboard (Lecturer)
-The dashboard is a page that links together information that a lecturer would want to be aware of at a glance. This includes received announcements, what is planned for the workspace schedule and the recent submissions made by students. Clicking 'View All' on any of the cards displayed will redirect to the relevant page that further expands to what's present in the dashboard.
+### Grades Centre
+Here you will be able to view submissions from the students who are part of the workspace.
 
-### Grades & Analytics
-The Grades & Analytics page is where you will be able to view submissions from the students who are part of the workspace.
+### Materials
+From this page you will be able to upload materials to the workspace which will be used by the students assigned to it. The materials included 3D Objects and PDFs
+
+
+### Environments
+From the environments page you should be able to explore the various 3D environments that Class Connect provides to enhance the learning experience. The main environments being:
+
+* The 3D Playground - Where are able view 3D models that have been uploaded to the workspace
+* The VR Playground - Similar to the 3D Playground, but further enhanced with VR Capability
+* The 3D Simulator  - A first-person perspective where you able to experience a curated scenario
+
+### Interactive
+This is where you can create course material in a tailored to go through a specific lesson plan that is had in mind.
+
+
+
+
+
+
 
 
 
