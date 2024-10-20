@@ -19,7 +19,7 @@ This document outlines all the architectural requirements for **ClassConnect**
 
 This document outlines the coding standards setup for **ClassConnect**
 
-## [Testing Document](Coding-Standards)
+## [Testing Document](https://github.com/COS301-SE-2024/ClassConnect/wiki/Testing-Document)
 
 This document outlines the testing standard for **ClassConnect**
 
