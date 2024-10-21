@@ -26,3 +26,7 @@ This document outlines the testing standard for **ClassConnect**
 ## [Technical Install Manual](https://github.com/COS301-SE-2024/ClassConnect/wiki/Technical-Install-Manual)
 
 This document outlines the technical install for **ClassConnect**
+
+## [Research Report](https://github.com/COS301-SE-2024/ClassConnect/wiki/Research-Report)
+
+This document outlines the research done for **ClassConnect**
