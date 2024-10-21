@@ -123,3 +123,5 @@ To help the practice feel more engaging 3D Materials can be viewed in AR mode, i
 
 ## Students 
 A student has similar but less privileged access to ClassConnect and certain aspects that are part of the platform. A student can interact with all aspects accessed by a lecturer, but with the limitation of only being able to view everything, and certain section related to the student
+
+[User Manual V3](User Manual V3)
