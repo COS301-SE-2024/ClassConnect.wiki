@@ -46,3 +46,7 @@ The purpose of this test policy is to establish a structured and consistent appr
 - **Defect Logging**: All defects will be logged in a defect tracking system in our case it will be GitHub Issues with clear descriptions, steps to reproduce, and severity levels.
 - **Defect Prioritization**: Defects will be categorized based on their impact on functionality and user experience. Critical defects will be addressed immediately, while lower-priority defects will be scheduled for resolution in subsequent sprints.
 - **Regular Review Meetings**: Weekly defect review meetings will be held to discuss the status of reported defects, identify trends, and adjust testing focus as necessary.
+
+## 10. Tests
+- Passing test action
+![Screenshot from 2024-10-21 06-38-34](https://github.com/user-attachments/assets/8d7dd2dc-8e04-4952-bd8c-2e15ec49ed71)
